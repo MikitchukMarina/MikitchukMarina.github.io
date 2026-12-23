@@ -38,18 +38,17 @@
         <div class="executive-summary" itemprop="description">
           {{ site.resume_header_intro }}
         </div>
-<p style="text-align: center;">
-  <a href="https://ideas.repec.org/f/pmi1032.html"
-     target="_blank" rel="noopener noreferrer">
-    RePEc
-  </a>
-</p>
-        {% if site.resume_looking_for_work == 'yes' %}
-        <a href="mailto:{{ site.resume_contact_email }}" class="contact-button no-print" itemprop="email">Contact me</a>
-        {% elsif site.resume_looking_for_work == 'no' %}
-        <a class="contact-button not-looking no-print">I'm not looking for work right now.</a>
-        {% else %}
-        {% endif %}
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 1.5rem 0;">
+          {% if site.resume_looking_for_work == 'yes' %}
+          <a href="mailto:{{ site.resume_contact_email }}" class="contact-button no-print" itemprop="email"
+             style="flex: 1 1 7.5rem; max-width: 220px; margin: 0;">Contact me</a>
+          {% elsif site.resume_looking_for_work == 'no' %}
+          <a class="contact-button not-looking no-print" style="margin: 0;">I'm not looking for work right now.</a>
+          {% endif %}
+          <a href="https://ideas.repec.org/f/pmi1032.html" class="contact-button" target="_blank" rel="noopener noreferrer"
+             style="flex: 1 1 7.5rem; max-width: 220px; margin: 0;">RePEc</a>
+        </div>
 
       </header>
 
